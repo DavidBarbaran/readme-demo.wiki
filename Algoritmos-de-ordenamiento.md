@@ -1,5 +1,3 @@
-# Algoritmos de ordenamiento
-
 <kbd>
 <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Quicksort.gif" width="100%"/>
 </kbd>
@@ -7,7 +5,7 @@
 
 Los algoritmos de ordenamiento nos permite reorganizar información de una manera especial basándonos en un criterio de ordenamiento.
 
-### ¿Por que ordenar datos?
+### :point_right:  ¿Por que ordenar datos?
 
 - Es mucho mas eficiente trabajar con datos cuando la información esta ordenada.
 - Reduce significativamente la complejidad de los problemas y es una técnica que reduce la complejidad de búsqueda.
@@ -34,6 +32,9 @@ Es decir como podemos libros, alumnos, ciudades, etc. Podemos ordenar cualquier 
 >Es importante recordar que la notación, ya sea O, Ω o Θ, expresa el **crecimiento asintótico de una función**, no tiene nada que ver intrínsecamente con los algoritmos en sí mismo.
 
 ##  QuickSort
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/tIYMCYooo3c" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 Es un algoritmo de ordenamiento que requiere **O(n^2)** operaciones para ordenar una lista de *N* elementos.
 
 Su funcionamiento es el siguiente:
