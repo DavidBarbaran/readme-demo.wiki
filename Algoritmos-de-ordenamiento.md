@@ -5,7 +5,7 @@
 
 Los algoritmos de ordenamiento nos permite reorganizar información de una manera especial basándonos en un criterio de ordenamiento.
 
-### :point_right:  ¿Por que ordenar datos?
+### ¿Por que ordenar datos?
 
 - Es mucho mas eficiente trabajar con datos cuando la información esta ordenada.
 - Reduce significativamente la complejidad de los problemas y es una técnica que reduce la complejidad de búsqueda.
@@ -30,6 +30,8 @@ Es decir como podemos libros, alumnos, ciudades, etc. Podemos ordenar cualquier 
 + Peor de los casos : O (n2)
 
 >Es importante recordar que la notación, ya sea O, Ω o Θ, expresa el **crecimiento asintótico de una función**, no tiene nada que ver intrínsecamente con los algoritmos en sí mismo.
+
+```https://www.youtube-nocookie.com/embed/tIYMCYooo3c```
 
 ##  QuickSort
 
