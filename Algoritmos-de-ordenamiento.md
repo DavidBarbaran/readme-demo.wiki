@@ -1,5 +1,3 @@
-# Algoritmos de ordenamiento
-
 <kbd>
 <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Quicksort.gif" width="100%"/>
 </kbd>
@@ -34,6 +32,20 @@ Es decir como podemos libros, alumnos, ciudades, etc. Podemos ordenar cualquier 
 >Es importante recordar que la notación, ya sea O, Ω o Θ, expresa el **crecimiento asintótico de una función**, no tiene nada que ver intrínsecamente con los algoritmos en sí mismo.
 
 ##  QuickSort
+Es un algoritmo de ordenamiento que requiere **O(n^2)** operaciones para ordenar una lista de *N* elementos.
+
+Su funcionamiento es el siguiente:
+1.   Buscar el mínimo elemento de la lista
+2.  Intercambiarlo con el primero
+3.   Buscar el siguiente mínimo en el resto de la lista
+4.  Intercambiarlo con el segundo
+
+Y en general:
+
+-   Buscar el mínimo elemento entre una posición  _i_  y el final de la lista
+-   Intercambiar el mínimo con el elemento de la posición  _i_
+
+**Complejidad computacional:**
 
 + Mejor caso : Ω(n log(n)) <!---Logaritmica-->
 + Promedio : Θ(n log(n)) <!---casi lineal -->
