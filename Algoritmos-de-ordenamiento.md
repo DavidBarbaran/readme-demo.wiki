@@ -34,8 +34,27 @@ Su funcionamiento es el siguiente:
 
 Y en general:
 
--   Buscar el mínimo elemento entre una posición  _i_  y el final de la lista
--   Intercambiar el mínimo con el elemento de la posición  _i_
+-   Buscar el mínimo elemento entre una posición  *i*  y el final de la lista
+-   Intercambiar el mínimo con el elemento de la posición  *i*
+
+```kotlin
+fun <T:Comparable<T>>selectionsort(items:MutableList<T>):MutableList<T>{  
+    if (items.isEmpty()){  
+        return items  
+    }  
+    for (idx in 0..items.count()){  
+        interactor.onInteracting()  
+        val array = items.subList(0,items.count()-idx)  
+        val minItem = array.min()  
+        val indexOfMinItem = array.indexOf(minItem)  
+        if (minItem != null) {  
+            items.removeAt(indexOfMinItem)  
+            items.add(minItem)
+        }  
+    }  
+    return items  
+}
+```
 
 **Complejidad computacional:**
 <!---Cuadratica-->
@@ -51,7 +70,7 @@ Es un algoritmo de clasificación eficiente  **O (N log N)** , que sirve como un
 
 > La eficiencia algorítmica es una propiedad de un algoritmo que se relaciona con la cantidad de recursos computacionales utilizados por el algoritmo.
 > 
-> Los recursos computacionales más simples son el tiempo de cálculo , la cantidad de pasos necesarios para resolver un problema y el espacio de memoria
+> Los recursos computacionales más simples son el tiempo de cálculo , la cantidad de pasos necesarios para resolver un problema y el espacio de memoria.
 
 Su funcionamiento es el siguiente:
 
@@ -59,6 +78,21 @@ Su funcionamiento es el siguiente:
 -   Resituar los demás elementos de la lista a cada lado del pivote, de manera que a un lado queden todos los menores que él, y al otro los mayores. Los elementos iguales al pivote pueden ser colocados tanto a su derecha como a su izquierda, dependiendo de la implementación deseada. En este momento, el pivote ocupa exactamente el lugar que le corresponderá en la lista ordenada.
 -   La lista queda separada en dos sublistas, una formada por los elementos a la izquierda del pivote, y otra por los elementos a su derecha.
 -   Repetir este proceso de forma recursiva para cada sublista mientras éstas contengan más de un elemento. Una vez terminado este proceso todos los elementos estarán ordenados.
+
+```kotlin
+fun <T:Comparable<T>>quicksort(items:List<T>):List<T>{  
+    interactor.onInteracting()  
+    if (items.count() < 2){  
+        return items  
+    }  
+    val pivot = items[items.count()/2]  
+    val equal = items.filter { it == pivot }  
+    val less = items.filter { it < pivot }  
+    val greater = items.filter { it > pivot }  
+    val quick = quicksort(less) + equal + quicksort(greater)  
+    return quick  
+}
+```
 
 **Complejidad computacional:**
 
