@@ -21,3 +21,4 @@ Podemos ordenar cualquier dato que sea comparable, por ejemplo:
 ### **¿Como ordenamos objetos?**
 
 Es decir como podemos libros, alumnos, ciudades, etc. Podemos ordenar cualquier cosa que tenga algún identificador o dato que sea comparable.
+
