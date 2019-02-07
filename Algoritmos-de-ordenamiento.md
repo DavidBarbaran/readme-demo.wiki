@@ -35,6 +35,7 @@ Es decir como podemos libros, alumnos, ciudades, etc. Podemos ordenar cualquier 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/tIYMCYooo3c" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+
 Es un algoritmo de ordenamiento que requiere **O(n^2)** operaciones para ordenar una lista de *N* elementos.
 
 Su funcionamiento es el siguiente:
