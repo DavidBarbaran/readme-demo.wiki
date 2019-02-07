@@ -1,3 +1,5 @@
+# Algoritmos de ordenamiento
+
 <kbd>
 <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Quicksort.gif" width="100%"/>
 </kbd>
@@ -29,14 +31,14 @@ Es decir como podemos libros, alumnos, ciudades, etc. Podemos ordenar cualquier 
 + Promedio : O (n2)
 + Peor de los casos : O (n2)
 
-> Ω denota un límite inferior, pero este límite puede o no ser ajustado.
+>Es importante recordar que la notación, ya sea O, Ω o Θ, expresa el **crecimiento asintótico de una función**, no tiene nada que ver intrínsecamente con los algoritmos en sí mismo.
 
 ##  QuickSort
 
-<!---Cuadratica-->
-+ Mejor caso : Ω(n log(n))
-+ Promedio : Θ(n log(n))
-+ Peor de los casos : O(n^2)
++ Mejor caso : Ω(n log(n)) <!---Logaritmica-->
++ Promedio : Θ(n log(n)) <!---casi lineal -->
++ Peor de los casos : O(n^2) <!---cuadrática-->
+
 
 ##  Big O Complexity
 
