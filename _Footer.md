@@ -1,1 +1,1 @@
-(David Barbarán)[https://github.com/DavidBarbaran]
+[David Barbarán](https://github.com/DavidBarbaran)
