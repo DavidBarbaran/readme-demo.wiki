@@ -100,6 +100,8 @@ fun <T:Comparable<T>>quicksort(items:List<T>):List<T>{
 + Promedio : Θ(n log(n)) <!---casi lineal -->
 + Peor de los casos : O(n^2) <!---cuadrática-->
 
+##  InsertionSort
+
 
 ##  Big O Complexity
 
