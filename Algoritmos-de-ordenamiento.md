@@ -118,13 +118,7 @@ ordenado y se coloca en su posición. A continuación, ejemplo de una lista de 1
 + Promedio : Θ(n^2) <!---cuadrática -->
 + Peor de los casos : O(n^2) <!---cuadrática-->
 
-##  Big O Complexity
-
-<kbd>
-<img src="https://he-s3.s3.amazonaws.com/media/uploads/ece920b.png" width="100%"/>
-</kbd>
-
-:rocket:  Encuentra  [aquí](https://github.com/DavidBarbaran/sorting-algorithms)  el codigo fuente de la demo.
+### :rocket:  Encuentra  [aquí](https://github.com/DavidBarbaran/sorting-algorithms)  el codigo fuente de la demo.
 
 ## Fuentes
 
