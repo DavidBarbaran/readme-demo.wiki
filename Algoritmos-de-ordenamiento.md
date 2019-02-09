@@ -112,6 +112,24 @@ con elementos que se encuentran en posiciones anteriores. Si resulta que el elem
 Si por el contrario, resulta que el elemento con el que se está comparando es menor que el elemento a ordenar, se detiene el proceso de comparación pues, se encontró que el elemento ya está
 ordenado y se coloca en su posición. A continuación, ejemplo de una lista de 10 elementos.
 
+```kotlin
+fun <T:Comparable<T>> insertionsort(items:MutableList<T>):List<T>{
+    if (items.isEmpty()){
+        return items
+    }
+    for (count in 1..items.count() - 1){
+        val item = items[count]
+        var i = count
+        while (i>0 && item < items[i - 1]){
+            items[i] = items[i - 1]
+            i -= 1
+        }
+        items[i] = item
+    }
+    return items
+}
+```
+
 **Complejidad computacional:**
 
 + Mejor caso : Ω(n) <!---constante-->
