@@ -26,7 +26,8 @@ Es decir como podemos libros, alumnos, ciudades, etc. Podemos ordenar cualquier 
 
 Es un algoritmo de ordenamiento que requiere **O (n2)** operaciones para ordenar una lista de *N* elementos.
 
-Su funcionamiento es el siguiente:
+**Su funcionamiento es el siguiente:**
+
 1.   Buscar el mínimo elemento de la lista
 2.   Intercambiarlo con el primero
 3.   Buscar el siguiente mínimo en el resto de la lista
@@ -72,7 +73,7 @@ Es un algoritmo de clasificación eficiente  **O (N log N)** , que sirve como un
 > 
 > Los recursos computacionales más simples son el tiempo de cálculo , la cantidad de pasos necesarios para resolver un problema y el espacio de memoria.
 
-Su funcionamiento es el siguiente:
+**Su funcionamiento es el siguiente:**
 
 -   Elegir un elemento del arreglo de elementos a ordenar, al que llamaremos  **pivote**.
 -   Resituar los demás elementos de la lista a cada lado del pivote, de manera que a un lado queden todos los menores que él, y al otro los mayores. Los elementos iguales al pivote pueden ser colocados tanto a su derecha como a su izquierda, dependiendo de la implementación deseada. En este momento, el pivote ocupa exactamente el lugar que le corresponderá en la lista ordenada.
@@ -102,9 +103,39 @@ fun <T:Comparable<T>>quicksort(items:List<T>):List<T>{
 
 ##  InsertionSort
 
+Es un algoritmo de clasificación simple que construye la matriz final ordenada (o lista) un elemento a la vez. Es mucho menos eficiente en listas grandes que los algoritmos más avanzados como ***Quicksort***.
+
+**Su funcionamiento es el siguiente:**
+
+Este metodo funciona de la siguiente manera, toma cada elemento del arreglo y lo compara
+con elementos que se encuentran en posiciones anteriores. Si resulta que el elemento con el que se está comparando es mayor que el elemento a ordenar, estos se intercambian de posición.
+Si por el contrario, resulta que el elemento con el que se está comparando es menor que el elemento a ordenar, se detiene el proceso de comparación pues, se encontró que el elemento ya está
+ordenado y se coloca en su posición. A continuación, ejemplo de una lista de 10 elementos.
+
+**Complejidad computacional:**
+
++ Mejor caso : Ω(n) <!---constante-->
++ Promedio : Θ(n^2) <!---cuadrática -->
++ Peor de los casos : O(n^2) <!---cuadrática-->
 
 ##  Big O Complexity
 
 <kbd>
 <img src="https://he-s3.s3.amazonaws.com/media/uploads/ece920b.png" width="100%"/>
 </kbd>
+
+:rocket:  Encuentra  [aquí](https://github.com/DavidBarbaran/sorting-algorithms)  el codigo fuente de la demo.
+
+## Fuentes
+
+ - [Kotlin algorithm](https://github.com/gazolla/Kotlin-Algorithm)
+ - [Kotlin algorithm club](https://github.com/bmaslakov/kotlin-algorithm-club)
+  - [Algorithmic efficiency](https://en.wikipedia.org/wiki/Algorithmic_efficiency)
+ - [Computational resource](https://en.wikipedia.org/wiki/Computational_resource)
+ - [What is the difference between O, Ω, and Θ?](https://stackoverflow.com/questions/1960424/what-is-the-difference-between-o-%ce%a9-and-%ce%98)
+ -  [Big-O Cheat Sheet](http://bigocheatsheet.com/)
+ - [Ordenamiento por selección](https://es.wikipedia.org/wiki/Ordenamiento_por_selecci%C3%B3n)
+ - [Selection sort](https://en.wikipedia.org/wiki/Selection_sort)
+ - [Quicksort (es)](https://es.wikipedia.org/wiki/Quicksort)
+ - [Quicksort (en)](https://en.wikipedia.org/wiki/Quicksort)
+ - [Insertion sort](https://en.wikipedia.org/wiki/Insertion_sort)
